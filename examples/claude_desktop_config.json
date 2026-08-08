@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "qinglong": {
+      "command": "node",
+      "args": ["/你的路径/qinglong-mcp/dist/index.js"],
+      "env": {
+        "QL_BASE_URL": "http://你的服务器IP:5700",
+        "QL_CLIENT_ID": "替换为client_id",
+        "QL_CLIENT_SECRET": "替换为client_secret"
+      }
+    }
+  }
+}
